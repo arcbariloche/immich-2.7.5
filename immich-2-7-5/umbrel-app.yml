@@ -1,0 +1,25 @@
+manifestVersion: 1
+id: immich-2-7-5
+name: immich-2-7-5
+tagline: Copia de seguridad y gestión de fotos y vídeos
+icon: https://raw.githubusercontent.com/immich-app/immich/main/design/immich-logo.svg
+category: Photos & Files
+version: "2.7.5"
+port: 2283
+description: >-
+  Immich es una solución autohospedada para realizar copias de seguridad,
+  organizar y explorar fotos y vídeos. Esta aplicación empaqueta Immich 2.7.5
+  para UmbrelOS y utiliza almacenamiento persistente para la biblioteca,
+  la caché de modelos, Redis y PostgreSQL.
+developer: Immich
+website: https://immich.app
+submitter: arcbariloche
+submission: https://github.com/arcbariloche/immich-2.7.5
+repo: https://github.com/arcbariloche/immich-2.7.5
+support: https://github.com/arcbariloche/immich-2.7.5/issues
+releaseNotes: >-
+  Versión inicial para UmbrelOS con Immich 2.7.5.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
